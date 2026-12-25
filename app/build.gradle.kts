@@ -16,8 +16,8 @@ android {
         applicationId = "com.aynicode.margen"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
-        versionCode = 6
-        versionName = "0.2.0-beta.5"
+        versionCode = 7
+        versionName = "0.2.0-beta.6"
     }
 
     // Lists the languages of res/values-* in the settings of Android.

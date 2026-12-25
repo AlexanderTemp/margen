@@ -122,5 +122,5 @@ in the screenshots are not included.
 
 ## Credits
 
-Made by **AttemptZ** (Alexander Nina) in Bolivia. The fonts, icons and libraries are listed in
+Made by **AttemptZ** in Bolivia. The fonts, icons and libraries are listed in
 [THIRD_PARTY.md](THIRD_PARTY.md). The book covers belong to their publishers.

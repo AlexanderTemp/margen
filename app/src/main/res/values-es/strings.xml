@@ -81,11 +81,11 @@
     <string name="beta">Beta experimental</string>
     <string name="version">Versión</string>
     <string name="developer">Desarrollador</string>
-    <string name="name">Nombre</string>
     <string name="country">País</string>
     <string name="about_text">Un lector de EPUB tranquilo, con tus subrayados y notas siempre en tu carpeta. Esta versión es de prueba y puede tener errores: guarda una copia de tus notas.</string>
     <string name="about_privacy">Sin cuentas ni servidores propios. Margen usa la red solo mientras sincronizas o buscas libros; esas páginas cargan su propia publicidad.</string>
-    <string name="about_credits">Hecho con Inter (OFL 1.1), Phosphor (MIT), jsoup (MIT), los colores de Tailwind CSS (MIT), AndroidX y Kotlin (Apache 2.0).\n© 2026 Alexander Nina</string>
+    <string name="about_credits">Hecho con Inter (OFL 1.1), Phosphor (MIT), jsoup (MIT), los colores de Tailwind CSS (MIT), AndroidX y Kotlin (Apache 2.0).\n© 2026 AttemptZ</string>
+    <string name="licenses">Licencias</string>
     <plurals name="books">
         <item quantity="one">%1$d libro</item>
         <item quantity="many">%1$d de libros</item>

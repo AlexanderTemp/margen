@@ -6,21 +6,27 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -35,6 +41,7 @@ enum class LibraryPanel {
     Sync,
     Look,
     About,
+    Licenses,
 }
 
 /** Everything that is not a book, behind a single button. */
@@ -106,7 +113,7 @@ private fun MenuRow(icon: ImageVector, title: String, detail: String, onClick: (
 }
 
 @Composable
-fun About() {
+fun About(onLicenses: () -> Unit) {
     val colors = MaterialTheme.colorScheme
     Column(
         Modifier.fillMaxWidth()
@@ -144,7 +151,6 @@ fun About() {
                 "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",
             )
             Fact(stringResource(R.string.developer), "AttemptZ")
-            Fact(stringResource(R.string.name), "Alexander Nina")
             Fact(stringResource(R.string.country), "Bolivia")
         }
         Text(
@@ -159,6 +165,26 @@ fun About() {
             textAlign = TextAlign.Center,
             color = colors.onSurfaceVariant,
         )
+        TextButton(onLicenses) { Text(stringResource(R.string.licenses)) }
+    }
+}
+
+/** The licenses ask for their full text to travel with the app. */
+@Composable
+fun Licenses() {
+    val resources = LocalResources.current
+    val paragraphs = remember {
+        resources
+            .openRawResource(R.raw.licenses)
+            .bufferedReader()
+            .use { it.readText() }
+            .split("\n\n")
+    }
+    LazyColumn(
+        contentPadding = PaddingValues(start = Space.lg, end = Space.lg, bottom = Space.xl),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        items(paragraphs) { Text(it.trimIndent(), style = MaterialTheme.typography.bodySmall) }
     }
 }
 

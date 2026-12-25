@@ -82,11 +82,11 @@
     <string name="beta">Experimental beta</string>
     <string name="version">Version</string>
     <string name="developer">Developer</string>
-    <string name="name">Name</string>
     <string name="country">Country</string>
     <string name="about_text">A quiet EPUB reader that keeps your highlights and notes in your own folder. This is a test version and may have bugs: keep a copy of your notes.</string>
     <string name="about_privacy">No accounts and no servers of its own. Margen uses the network only while you sync or look for books; those pages load their own ads.</string>
-    <string name="about_credits">Made with Inter (OFL 1.1), Phosphor (MIT), jsoup (MIT), the Tailwind CSS colors (MIT), AndroidX and Kotlin (Apache 2.0).\n© 2026 Alexander Nina</string>
+    <string name="about_credits">Made with Inter (OFL 1.1), Phosphor (MIT), jsoup (MIT), the Tailwind CSS colors (MIT), AndroidX and Kotlin (Apache 2.0).\n© 2026 AttemptZ</string>
+    <string name="licenses">Licenses</string>
     <plurals name="books">
         <item quantity="one">%1$d book</item>
         <item quantity="other">%1$d books</item>

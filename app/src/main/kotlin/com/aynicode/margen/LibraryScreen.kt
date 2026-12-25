@@ -91,7 +91,8 @@ fun LibraryScreen(state: MargenState, model: MargenModel) {
                     }
                 LibraryPanel.Sync -> SyncSheet(state, model)
                 LibraryPanel.Look -> Appearance(state.look, model::look)
-                LibraryPanel.About -> About()
+                LibraryPanel.About -> About { panel = LibraryPanel.Licenses }
+                LibraryPanel.Licenses -> Licenses()
                 null -> Unit
             }
         }
