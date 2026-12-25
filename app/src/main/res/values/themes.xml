@@ -1,0 +1,4 @@
+<resources>
+    <color name="ic_background">#155DFC</color>
+    <style name="Theme.Margen" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
