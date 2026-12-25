@@ -128,10 +128,11 @@ class Epub(file: File) : Closeable {
         val index =
             document.named("nav").firstOrNull { "toc" in it.attr("epub:type").split(' ') }
                 ?: document
-        val points = index.named("navPoint").map {
-            val source = it.named("content").firstOrNull()?.attr("src").orEmpty()
-            it.named("text").firstOrNull()?.text().orEmpty() to source
-        }
+        val points =
+            index.named("navPoint").map {
+                val source = it.named("content").firstOrNull()?.attr("src").orEmpty()
+                it.named("text").firstOrNull()?.text().orEmpty() to source
+            }
         val links = index.named("a").map { it.text() to it.attr("href") }
         return (points + links)
             .filter { (title) -> title.isNotBlank() }

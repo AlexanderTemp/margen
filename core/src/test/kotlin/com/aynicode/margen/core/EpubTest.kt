@@ -101,7 +101,12 @@ class EpubTest {
         Epub(file).use {
             val (a, b) = it.chapters()
             val expected =
-                listOf(Section("Inicio", 0), Section("Uno", 1), Section("Dos", 3), Section("Tres", 4))
+                listOf(
+                    Section("Inicio", 0),
+                    Section("Uno", 1),
+                    Section("Dos", 3),
+                    Section("Tres", 4),
+                )
             assertEquals(expected, a.sections)
             assertEquals(listOf(Section("Sin índice", 0)), b.sections)
         }

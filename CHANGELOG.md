@@ -3,7 +3,7 @@
 Versions follow [Semantic Versioning](https://semver.org): `0.x` may still change anything, and `-beta.N` marks an
 experimental release. `versionCode` in `app/build.gradle.kts` grows by one with every build given to someone.
 
-## 0.2.0-beta.5 (code 6) · 2026-12-25
+## 0.2.0-beta.5 (code 6) · 2026-12-24
 
 - The table of contents lists every chapter, also when one file of the book holds several.
 

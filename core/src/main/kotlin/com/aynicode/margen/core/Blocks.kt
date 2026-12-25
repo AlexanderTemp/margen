@@ -33,7 +33,10 @@ private val Skipped =
     setOf("script", "style", "head", "title", "template", "rt", "rp", "audio", "video")
 
 /** The blocks, and the position of the block where each #anchor of the page falls. */
-internal fun blocksOf(body: Element, path: (String) -> String): Pair<List<Block>, Map<String, Int>> {
+internal fun blocksOf(
+    body: Element,
+    path: (String) -> String,
+): Pair<List<Block>, Map<String, Int>> {
     val reader = BlockReader(path).apply { visit(body, 0, false) }
     return reader.finish() to reader.anchors
 }
